@@ -7,5 +7,7 @@ requires-python = ">=3.13"
 dependencies = [
     "langchain-core>=1.2.7",
     "langchain-openai>=1.1.7",
+    "langgraph>=1.0.5",
     "openai>=2.15.0",
+    "python-dotenv>=1.2.1",
 ]
