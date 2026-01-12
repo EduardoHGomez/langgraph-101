@@ -13,3 +13,7 @@ wheels/
 .env
 
 uv.lock
+
+travel2.backup.sqlite
+travel2.sqlite
+
